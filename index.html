@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Al-Qur'an Digital</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="header-container">
+            <div class="logo">
+                <i class="fa-solid fa-book-quran"></i>
+                <h1>Al-Qur'an Digital</h1>
+            </div>
+            <div class="search-container">
+                <i class="fa-solid fa-search"></i>
+                <input type="text" id="searchInput" placeholder="Cari Surat (contoh: Yasin, Al-Mulk)..." autocomplete="off">
+            </div>
+        </div>
+        <div class="header-ornament"></div>
+    </header>
+
+    <main class="container">
+        <!-- Error Message Container -->
+        <div id="errorMessage" class="error-message hidden">
+            <i class="fa-solid fa-circle-exclamation"></i>
+            <p>Gagal mengambil data. Silakan periksa koneksi internet Anda.</p>
+            <button id="retryBtn" class="btn-primary">Coba Lagi</button>
+        </div>
+
+        <!-- Loading Spinner Container -->
+        <div id="loadingSpinner" class="loader-container">
+            <div class="spinner"></div>
+            <p>Memuat daftar surat...</p>
+        </div>
+
+        <!-- Surahs Grid Container -->
+        <div id="surahGrid" class="surah-grid">
+            <!-- Surah Cards will be injected here via JavaScript -->
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 Al-Qur'an Digital. Dibuat dengan tema Ramadhan.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

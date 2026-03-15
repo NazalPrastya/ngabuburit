@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detail Surat - Al-Qur'an Digital</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="header-container" style="gap: 0.5rem">
+            <div class="logo">
+                <i class="fa-solid fa-book-quran"></i>
+                <h1>Al-Qur'an Digital</h1>
+            </div>
+        </div>
+        <div class="header-ornament"></div>
+    </header>
+
+    <main class="container">
+        <a href="index.html" class="back-btn">
+            <i class="fa-solid fa-arrow-left"></i> Kembali ke Daftar Surat
+        </a>
+
+        <!-- Error Message Container -->
+        <div id="errorMessage" class="error-message hidden">
+            <i class="fa-solid fa-circle-exclamation"></i>
+            <p>Gagal mengambil data ayat. Silakan periksa koneksi internet Anda.</p>
+            <button id="retryBtn" class="btn-primary">Coba Lagi</button>
+        </div>
+
+        <!-- Loading Spinner Container -->
+        <div id="loadingSpinner" class="loader-container">
+            <div class="spinner"></div>
+            <p>Memuat detail surat...</p>
+        </div>
+
+        <!-- Content Container -->
+        <div id="surahContent" class="hidden">
+            <!-- Surah Detail Header -->
+            <div class="surah-detail-header" id="surahHeader">
+                <!-- Content injected via JS -->
+            </div>
+
+            <!-- Verse List Container -->
+            <div class="verse-list" id="verseList">
+                <!-- Verse Cards will be injected here via JS -->
+            </div>
+            
+            <!-- Global Audio Element -->
+            <audio id="globalAudioPlayer" class="hidden"></audio>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 Al-Qur'an Digital. Dibuat dengan tema Ramadhan.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
